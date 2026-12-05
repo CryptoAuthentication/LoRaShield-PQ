@@ -27,7 +27,7 @@ LEO-assisted drone communication environment using Wi-Fi and
 point-to-point LoRa RF communication interfaces.
 
 <p align="center">
-  <img src="assets/testbed_schematic.png" width="950">
+  <img src="testbed_schematic.png" width="950">
 </p>
 
 <p align="center">
